@@ -1,0 +1,13 @@
+packages:
+    - .
+
+# Ignore releases published less than 24h ago when resolving versions.
+minimumReleaseAge: 1440
+
+permissions:
+    "@tanstack/react-hotkeys":
+        skills: true
+    "@tanstack/react-router":
+        skills: true
+    "@tanstack/react-start":
+        skills: true

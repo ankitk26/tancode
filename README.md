@@ -60,9 +60,7 @@ A simple online code editor where you can write and run code in a few programmin
 2. Install dependencies:
 
     ```bash
-    npm install
-    # or
-    bun install
+    pnpm install
     ```
 
 3. Create a `.env.local` file:
@@ -83,9 +81,7 @@ A simple online code editor where you can write and run code in a few programmin
 4. Run the development server:
 
     ```bash
-    npm run dev
-    # or
-    bun run dev
+    pnpm dev
     ```
 
 5. Open your browser and navigate to `http://localhost:3000`

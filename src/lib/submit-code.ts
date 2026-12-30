@@ -22,7 +22,7 @@ function getJdoodlePayload(data: SubmitCodeInput) {
 }
 
 export const submitCode = createServerFn({ method: "POST" })
-	.inputValidator((data: SubmitCodeInput) => data)
+	.validator((data: SubmitCodeInput) => data)
 	.handler(async ({ data }): Promise<SubmissionOutput> => {
 		const response = await fetch("https://api.jdoodle.com/v1/execute", {
 			method: "post",

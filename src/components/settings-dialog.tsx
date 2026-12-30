@@ -5,7 +5,6 @@ import FontSizeInput from "@/components/font-size-input";
 import {
 	Dialog,
 	DialogContent,
-	DialogDescription,
 	DialogHeader,
 	DialogTitle,
 	DialogTrigger,
